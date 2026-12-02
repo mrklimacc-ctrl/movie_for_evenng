@@ -1,0 +1,30 @@
+# Виртуальное окружение
+.venv/
+env/
+venv/
+
+# Секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service-account*.json
+*credentials*.json
+
+# Кэш Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Логи
+*.log
+
+# Настройки редакторов
+.vscode/
+.idea/
+
+materials/
+export.py

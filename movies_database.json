@@ -1,0 +1,259 @@
+{
+    "database_name": "Movies Collection DB",
+    "total_records": 23,
+    "movies": [
+        {
+            "title_ru": "Адвокат дьявола",
+            "title_en": "The Devil's Advocate",
+            "year": 1997,
+            "director": "Тейлор Хэкфорд",
+            "country": "США, Германия",
+            "genre": "триллер, драма, детектив, фэнтези",
+            "duration_min": 144,
+            "rating_kinopoisk": 8.2,
+            "imdb_rating": 7.5
+        },
+        {
+            "title_ru": "Немыслимое",
+            "title_en": "Unthinkable",
+            "year": 2010,
+            "director": "Грегор Джордан",
+            "country": "США",
+            "genre": "триллер, драма, криминал",
+            "duration_min": 97,
+            "rating_kinopoisk": 7.9,
+            "imdb_rating": 7.1
+        },
+        {
+            "title_ru": "Время убивать",
+            "title_en": "A Time to Kill",
+            "year": 1996,
+            "director": "Джоэл Шумахер",
+            "country": "США",
+            "genre": "криминал, драма, триллер",
+            "duration_min": 149,
+            "rating_kinopoisk": 7.9,
+            "imdb_rating": 7.5
+        },
+        {
+            "title_ru": "Полицейские",
+            "title_en": "Cop Land",
+            "year": 1997,
+            "director": "Джеймс Мэнголд",
+            "country": "США",
+            "genre": "драма, криминал, триллер",
+            "duration_min": 105,
+            "rating_kinopoisk": 7.1,
+            "imdb_rating": 6.9
+        },
+        {
+            "title_ru": "Зеленая миля",
+            "title_en": "The Green Mile",
+            "year": 1999,
+            "director": "Фрэнк Дарабонт",
+            "country": "США",
+            "genre": "драма, фэнтези, криминал, детектив",
+            "duration_min": 189,
+            "rating_kinopoisk": 9.1,
+            "imdb_rating": 8.6
+        },
+        {
+            "title_ru": "Спасти рядового Райана",
+            "title_en": "Saving Private Ryan",
+            "year": 1998,
+            "director": "Стивен Спилберг",
+            "country": "США",
+            "genre": "драма, военный, история, боевик",
+            "duration_min": 169,
+            "rating_kinopoisk": 8.2,
+            "imdb_rating": 8.6
+        },
+        {
+            "title_ru": "Прогулка среди могил",
+            "title_en": "A Walk Among the Tombstones",
+            "year": 2014,
+            "director": "Скотт Фрэнк",
+            "country": "США",
+            "genre": "детектив, триллер, драма, криминал",
+            "duration_min": 114,
+            "rating_kinopoisk": 6.7,
+            "imdb_rating": 6.5
+        },
+        {
+            "title_ru": "Старикам тут не место",
+            "title_en": "No Country for Old Men",
+            "year": 2007,
+            "director": "Итан Коэн, Джоэл Коэн",
+            "country": "США",
+            "genre": "триллер, криминал, драма, детектив",
+            "duration_min": 122,
+            "rating_kinopoisk": 7.8,
+            "imdb_rating": 8.2
+        },
+        {
+            "title_ru": "Поймай меня если сможешь",
+            "title_en": "Catch Me If You Can",
+            "year": 2002,
+            "director": "Стивен Спилберг",
+            "country": "США, Канада",
+            "genre": "криминал, драма, биография",
+            "duration_min": 141,
+            "rating_kinopoisk": 8.5,
+            "imdb_rating": 8.1
+        },
+        {
+            "title_ru": "Три билборда на границе Эббинг, Миссури",
+            "title_en": "Three Billboards Outside Ebbing, Missouri",
+            "year": 2017,
+            "director": "Мартин МакДона",
+            "country": "Великобритания, США",
+            "genre": "драма, криминал, комедия",
+            "duration_min": 115,
+            "rating_kinopoisk": 8.2,
+            "imdb_rating": 8.1
+        },
+        {
+            "title_ru": "По соображениям совести",
+            "title_en": "Hacksaw Ridge",
+            "year": 2016,
+            "director": "Мэл Гибсон",
+            "country": "США, Австралия",
+            "genre": "биография, драма, военный, история",
+            "duration_min": 139,
+            "rating_kinopoisk": 8.2,
+            "imdb_rating": 8.1
+        },
+        {
+            "title_ru": "В центре внимания",
+            "title_en": "Spotlight",
+            "year": 2015,
+            "director": "Том МакКарти",
+            "country": "США",
+            "genre": "драма, биография, история",
+            "duration_min": 128,
+            "rating_kinopoisk": 7.5,
+            "imdb_rating": 8.1
+        },
+        {
+            "title_ru": "Голгофа",
+            "title_en": "Calvary",
+            "year": 2013,
+            "director": "Джон Майкл МакДона",
+            "country": "Ирландия, Великобритания",
+            "genre": "драма, комедия",
+            "duration_min": 102,
+            "rating_kinopoisk": 7.4,
+            "imdb_rating": 7.4
+        },
+        {
+            "title_ru": "Банши Инишерина",
+            "title_en": "The Banshees of Inisherin",
+            "year": 2022,
+            "director": "Мартин МакДона",
+            "country": "Ирландия, Великобритания, США",
+            "genre": "драма, комедия",
+            "duration_min": 114,
+            "rating_kinopoisk": 7.4,
+            "imdb_rating": 7.7
+        },
+        {
+            "title_ru": "Список Шиндлера",
+            "title_en": "Schindler's List",
+            "year": 1993,
+            "director": "Стивен Спилберг",
+            "country": "США",
+            "genre": "драма, военный, биография, история",
+            "duration_min": 195,
+            "rating_kinopoisk": 8.8,
+            "imdb_rating": 9.0
+        },
+        {
+            "title_ru": "Амели",
+            "title_en": "Le fabuleux destin de Amélie Poulain",
+            "year": 2001,
+            "director": "Жан-Пьер Жене",
+            "country": "Франция, Германия",
+            "genre": "мелодрама, комедия",
+            "duration_min": 122,
+            "rating_kinopoisk": 8.0,
+            "imdb_rating": 8.3
+        },
+        {
+            "title_ru": "Побег из Шоушенка",
+            "title_en": "The Shawshank Redemption",
+            "year": 1994,
+            "director": "Фрэнк Дарабонт",
+            "country": "США",
+            "genre": "драма",
+            "duration_min": 142,
+            "rating_kinopoisk": 9.1,
+            "imdb_rating": 9.3
+        },
+        {
+            "title_ru": "Храброе сердце",
+            "title_en": "Braveheart",
+            "year": 1995,
+            "director": "Мэл Гибсон",
+            "country": "США",
+            "genre": "биография, военный, история, драма",
+            "duration_min": 178,
+            "rating_kinopoisk": 8.3,
+            "imdb_rating": 8.4
+        },
+        {
+            "title_ru": "Линкольн для адвоката",
+            "title_en": "The Lincoln Lawyer",
+            "year": 2011,
+            "director": "Брэд Фурман",
+            "country": "США",
+            "genre": "триллер, драма, криминал, детектив",
+            "duration_min": 118,
+            "rating_kinopoisk": 7.7,
+            "imdb_rating": 7.3
+        },
+        {
+            "title_ru": "Другой мужчина",
+            "title_en": "The Other Man",
+            "year": 2008,
+            "director": "Ричард Эйр",
+            "country": "Великобритания, США",
+            "genre": "драма, детектив, мелодрама",
+            "duration_min": 90,
+            "rating_kinopoisk": 6.2,
+            "imdb_rating": 5.6
+        },
+        {
+            "title_ru": "Гладиатор",
+            "title_en": "Gladiator",
+            "year": 2000,
+            "director": "Ридли Скотт",
+            "country": "США, Великобритания",
+            "genre": "история, боевик, драма, приключения",
+            "duration_min": 155,
+            "rating_kinopoisk": 8.6,
+            "imdb_rating": 8.5
+        },
+        {
+            "title_ru": "Лобстер",
+            "title_en": "The Lobster",
+            "year": 2015,
+            "director": "Йоргос Лантимос",
+            "country": "Ирландия, Великобритания, Греция и др.",
+            "genre": "фантастика, триллер, драма, комедия, мелодрама",
+            "duration_min": 119,
+            "rating_kinopoisk": 7.0,
+            "imdb_rating": 7.1
+        },
+        {
+            "title_ru": "Шоу Трумана",
+            "title_en": "The Truman Show",
+            "year": 1998,
+            "director": "Питер Уир",
+            "country": "США",
+            "genre": "драма, комедия, фантастика",
+            "duration_min": 103,
+            "rating_kinopoisk": 8.3,
+            "imdb_rating": 8.2
+        }
+    ]
+}
